@@ -1,0 +1,57 @@
+{
+  "ClassName": "Folder",
+  "Children": [
+    {
+      "Name": "StateChanged",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "Notice",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "RequestSnapshot",
+      "ClassName": "RemoteFunction"
+    },
+    {
+      "Name": "Dialogue",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "DialogueAction",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "WorldEvent",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "ShopOpen",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "ShopPurchase",
+      "ClassName": "RemoteFunction"
+    },
+    {
+      "Name": "CosmeticOpen",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "CosmeticAction",
+      "ClassName": "RemoteFunction"
+    },
+    {
+      "Name": "Feedback",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "TutorialSeen",
+      "ClassName": "RemoteEvent"
+    },
+    {
+      "Name": "SwitchBin",
+      "ClassName": "RemoteEvent"
+    }
+  ]
+}
