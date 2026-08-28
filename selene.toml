@@ -1,0 +1,6 @@
+std = "roblox"
+
+[lints]
+# โค้ดเบสนี้ใช้สไตล์ one-liner (`if x then y end`, `function() ... end`) ทั้งโปรเจกต์โดยตั้งใจ
+# ปิด lint นี้เพื่อให้ warning ที่เหลือเป็นสัญญาณจริง ไม่ใช่ noise 69 รายการ
+multiple_statements = "allow"
